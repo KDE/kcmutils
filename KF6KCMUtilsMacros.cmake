@@ -1,26 +1,7 @@
 # SPDX-FileCopyrightText: 2022 Alexander Lohnau <alexander.lohnau@gmx.de>
 # SPDX-License-Identifier: BSD-3-Clause
 
-#.rst:
-# KF6KCMUtilsGenerateModuleData
-# ---------------------------
-#
-# This module provides the ``kcmutils_generate_module_data`` function for
-# generating basic module data classes. Class derivated from KCModuleData
-# ::
-#
-#   kcmutils_generate_module_data(<sources_var | target_name (since 6.0)>
-#       MODULE_DATA_CLASS_NAME <class_name>
-#       MODULE_DATA_HEADER <header_file_name>
-#       SETTINGS_HEADERS <setting_header.h> [<second_setting_header.h> [...]]]
-#       SETTINGS_CLASSES <SettingClass> [<SecondSettingClass> [...]]]
-#   )
-#
-# A header file, ``<header_file_name>``, will be generated along with a corresponding
-# source file, which will be added to ``<sources_var>``. These will provide a
-# KCModuleData that can be referred to from C++ code using ``<class_name>``.
-# This module will autoregister settings declared on ``setting_header.h`` with class name ``SettingClass``.
-# Multiple settings classes / settings headers can be specified.
+# see kcmutils-cmake.qdoc for documentation
 
 set(_KCMODULE_DATA_TEMPLATE_CPP "${CMAKE_CURRENT_LIST_DIR}/kcmutilsgeneratemoduledata.cpp.in")
 set(_KCMODULE_DATA_TEMPLATE_H   "${CMAKE_CURRENT_LIST_DIR}/kcmutilsgeneratemoduledata.h.in")
@@ -114,20 +95,6 @@ function(kcmutils_generate_module_data sources_var)
     endif()
 endfunction()
 
-
-# kcmutils_generate_desktop_file(kcm_target_nam)
-#
-# This macro generates a desktop file for the given KCM.
-# This desktop file has the following attributes:
-# Type=Application
-# NoDisplay=true
-# Icon=icon from the .json file
-# Name=name from the .json file
-# Name[foo]=translated name from the .json file
-# and an Exec launching it in systemsettings
-# The .json file must have the same basename as the kcm_target parameter.
-# Since 5.97
-
 function(kcmutils_generate_desktop_file kcm_target)
     set(OUT_FILE ${CMAKE_CURRENT_BINARY_DIR}/${kcm_target}.desktop)
     set(IN_FILE ${CMAKE_CURRENT_SOURCE_DIR}/${kcm_target}.json)
@@ -153,9 +120,6 @@ function(kcmutils_generate_desktop_file kcm_target)
     endif()
 endfunction()
 
-# kcmutils_add_qml_kcm(target_name [SOURCES <src> [...]] [INSTALL_NAMESPACE "plasma/kcms/somesubdir"] [DISABLE_DESKTOP_FILE_GENERATION])
-#
-# Since 6.0
 function(kcmutils_add_qml_kcm target_name)
     set(options DISABLE_DESKTOP_FILE_GENERATION)
     set(oneValueArgs INSTALL_NAMESPACE)

@@ -1,0 +1,96 @@
+/*!
+\group cmake-commands-kcmutils
+\title CMake Commands in KCMUtils
+\brief Lists CMake commands defined in KF6::KCMUtils.
+
+The following CMake commands are defined when KF6::KCMUtils is loaded, for instance
+with
+
+\code
+find_package(KF6KCMUtils)
+\endcode
+*/
+
+/*!
+\page kcmutils-cmake-kcmutils-generate-module-data.html
+\ingroup cmake-commands-kcmutils
+
+\title kcmutils_generate_module_data
+\keyword kcmutils_generate_module_data()
+
+\summary {Generate module data class}
+
+\section1 Synopsis
+
+\badcode
+kcmutils_generate_module_data(<sources_var | target_name (since 6.0)>
+    MODULE_DATA_CLASS_NAME <class_name>
+    MODULE_DATA_HEADER <header_file_name>
+    SETTINGS_HEADERS <setting_header.h> [<second_setting_header.h> [...]]]
+    SETTINGS_CLASSES <SettingClass> [<SecondSettingClass> [...]]]
+)
+\endcode
+
+\section1 Description
+
+This module provides the kcmutils_generate_module_data function for generating basic module data classes.
+
+A header file, \c <header_file_name>, will be generated along with a corresponding source file, which will be added to \c <sources_var>. These will provide a KCModuleData that can be referred to from C++ code using \c <class_name>. This module will autoregister settings declared on \c setting_header.h with class name \c SettingClass.
+
+Multiple settings classes / settings headers can be specified.
+*/
+
+/*!
+ \page kcmutils-cmake-kcmutils-generate-desktop-file.html
+ \ingroup cmake-commands-kcmutils
+
+ \title kcmutils_generate_desktop_file
+ \keyword kcmutils_generate_desktop_file()
+
+ \summary {Generate desktop file for a KCM}
+
+ \section1 Synopsis
+
+ \badcode
+ kcmutils_generate_desktop_file(kcm_target_name)
+ \endcode
+
+ \section1 Description
+
+ This macro generates a desktop file for the given KCM.
+
+ This desktop file has the following attributes:
+ \badcode
+ Type=Application
+ NoDisplay=true
+ Icon=icon from the .json file
+ Name=name from the .json file
+ Name[foo]=translated name from the .json file
+ \endcode
+
+ and an Exec launching it in systemsettings
+
+ The .json file must have the same basename as the kcm_target parameter.
+
+ Since 5.97
+*/
+
+/*!
+ \page kcmutils-cmake-kcmutils-add-qml-kcm.html
+ \ingroup cmake-commands-kcmutils
+
+ \title kcmutils_add_qml_kcm
+ \keyword kcmutils_add_qml_kcm()
+
+ \summary {Create a KCM}
+
+ \section1 Synopsis
+
+ \badcode
+ kcmutils_add_qml_kcm(target_name [SOURCES <src> [...]] [INSTALL_NAMESPACE "plasma/kcms/somesubdir"] [DISABLE_DESKTOP_FILE_GENERATION])
+ \endcode
+
+ \section1 Description
+
+ Since 6.0
+ */
