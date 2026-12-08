@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:55+0000\n"
 "PO-Revision-Date: 2023-03-11 18:07+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -135,7 +135,7 @@ msgstr "Nenájdené pluginy"
 msgid "No items found"
 msgstr "Neboli nájdené žiadne položky"
 
-#: quick/kquickconfigmodule.cpp:136
+#: quick/kquickconfigmodule.cpp:139
 #, kde-format
 msgid "Could not find resource '%1'"
 msgstr "Nepodarilo sa nájsť službu '%1'."

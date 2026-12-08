@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:55+0000\n"
 "PO-Revision-Date: 2009-02-10 20:44+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -134,7 +134,7 @@ msgstr "नइ मिलिस"
 msgid "No items found"
 msgstr "नइ मिलिस"
 
-#: quick/kquickconfigmodule.cpp:136
+#: quick/kquickconfigmodule.cpp:139
 #, fuzzy, kde-format
 #| msgid "Could not find service '%1'."
 msgid "Could not find resource '%1'"

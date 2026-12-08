@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:55+0000\n"
 "PO-Revision-Date: 2025-04-26 22:21+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -126,7 +126,7 @@ msgstr "Nem találhatók bővítmények"
 msgid "No items found"
 msgstr "Nem találhatók elemek"
 
-#: quick/kquickconfigmodule.cpp:136
+#: quick/kquickconfigmodule.cpp:139
 #, kde-format
 msgid "Could not find resource '%1'"
 msgstr "A(z) „%1” erőforrás nem található."

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:55+0000\n"
 "PO-Revision-Date: 2022-05-01 22:36+0400\n"
 "Last-Translator: Kheyyam Gojayev <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -128,7 +128,7 @@ msgstr "Qoşmalar tapılmadı"
 msgid "No items found"
 msgstr "Qoşmalar tapılmadı"
 
-#: quick/kquickconfigmodule.cpp:136
+#: quick/kquickconfigmodule.cpp:139
 #, kde-format
 msgid "Could not find resource '%1'"
 msgstr ""

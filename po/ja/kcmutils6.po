@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-11 00:56+0000\n"
+"POT-Creation-Date: 2026-12-08 00:55+0000\n"
 "PO-Revision-Date: 2025-01-23 07:22+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -139,7 +139,7 @@ msgstr "プラグインは見つかりませんでした"
 msgid "No items found"
 msgstr "アイテムが見つかりません"
 
-#: quick/kquickconfigmodule.cpp:136
+#: quick/kquickconfigmodule.cpp:139
 #, kde-format
 msgid "Could not find resource '%1'"
 msgstr "リソース '%1' は見つかりませんでした"

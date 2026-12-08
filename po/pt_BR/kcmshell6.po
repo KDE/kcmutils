@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kcmutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-02 00:40+0000\n"
-"PO-Revision-Date: 2026-05-02 04:56-0300\n"
+"PO-Revision-Date: 2026-12-07 19:24-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,7 +32,7 @@ msgstr "elchevive@opensuse.org"
 #, kde-format
 msgid "A tool to start single system settings modules"
 msgstr ""
-"Uma ferramenta para iniciar os módulos das Configurações do Sistema "
+"Uma ferramenta para iniciar os módulos das Configurações do sistema "
 "separadamente"
 
 #: main.cpp:112
