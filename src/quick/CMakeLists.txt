@@ -30,7 +30,6 @@ target_link_libraries(KF6KCMUtilsQuick
   PRIVATE
     Qt6::Qml
     KF6::I18n
-    KF6::ConfigGui
     Qt6::Quick
     kcmutils_logging_STATIC
 )
