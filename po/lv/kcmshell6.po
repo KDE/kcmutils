@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kcmutils package.
 #
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-02 00:40+0000\n"
-"PO-Revision-Date: 2026-11-28 15:12+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -31,7 +32,7 @@ msgstr "toms.trasuns@posteo.net"
 #: main.cpp:110
 #, kde-format
 msgid "A tool to start single system settings modules"
-msgstr "Rīks, lai ieslēgtu atsevišķas sistēmas iestatījumu moduļus"
+msgstr "Rīks atsevišķu sistēmas iestatījumu moduļu palaišanai"
 
 #: main.cpp:112
 #, kde-format
@@ -76,7 +77,7 @@ msgstr "Waldo Bastian"
 #: main.cpp:125
 #, kde-format
 msgid "List all possible modules"
-msgstr "Iespējamo moduļu uzskaitījums"
+msgstr "Uzskaitīt visus iespējamos moduļus"
 
 #: main.cpp:126
 #, kde-format
@@ -86,7 +87,7 @@ msgstr "Atveramais konfigurācijas modulis"
 #: main.cpp:127
 #, kde-format
 msgid "Space separated arguments for the module"
-msgstr "Ar komatu atdalīti moduļa parametri"
+msgstr "Ar atstarpēm atdalīti moduļa parametri"
 
 #: main.cpp:128
 #, kde-format
@@ -111,7 +112,7 @@ msgstr "Iekšēji, testēšanai"
 #: main.cpp:139
 #, kde-format
 msgid "The following modules are available:"
-msgstr "Pieejami ir sekojošie moduļi:"
+msgstr "Pieejami ir šādi moduļi:"
 
 #: main.cpp:156
 #, kde-format
