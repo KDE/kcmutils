@@ -44,7 +44,16 @@ public:
         const QString metaDataKCM = plugin.value(QStringLiteral("X-KDE-ConfigModule"));
 
         if (!metaDataKCM.isEmpty()) {
-            const QString absoluteKCMPath = QPluginLoader(metaDataKCM).fileName();
+            QString absoluteKCMPath = QPluginLoader(metaDataKCM).fileName();
+
+            if (absoluteKCMPath.isEmpty()) {
+                // WARNING: This is not public API. It's just there as a porting aid for the webshortcuts KCM. It can be removed at any time.
+                // TODO: Remove this once it's no longer needed
+                if (const auto fallback = plugin.value(QStringLiteral("X-KDE-ConfigModule-Fallback")); !fallback.isEmpty()) {
+                    absoluteKCMPath = QPluginLoader(fallback).fileName();
+                }
+            }
+
             // If we have a static plugin the file does not exist on disk
             // instead we query in the plugin namespace
             if (absoluteKCMPath.isEmpty()) {
