@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-05-02 00:40+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-12-13 10:31+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -29,92 +29,92 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "toms.trasuns@posteo.net"
 
-#: main.cpp:110
+#: main.cpp:102
 #, kde-format
 msgid "A tool to start single system settings modules"
 msgstr "Rīks atsevišķu sistēmas iestatījumu moduļu palaišanai"
 
-#: main.cpp:112
+#: main.cpp:104
 #, kde-format
 msgid "(c) 1999-2023, The KDE Developers"
 msgstr "(c) 1999—2023, KDE izstrādātāji"
 
-#: main.cpp:114
+#: main.cpp:106
 #, kde-format
 msgid "Frans Englich"
 msgstr "Frans Englich"
 
-#: main.cpp:114
+#: main.cpp:106
 #, kde-format
 msgid "Maintainer"
 msgstr "Uzturētājs"
 
-#: main.cpp:115
+#: main.cpp:107
 #, kde-format
 msgid "Daniel Molkentin"
 msgstr "Daniel Molkentin"
 
-#: main.cpp:116
+#: main.cpp:108
 #, kde-format
 msgid "Matthias Hoelzer-Kluepfel"
 msgstr "Matthias Hoelzer-Kluepfel"
 
-#: main.cpp:117
+#: main.cpp:109
 #, kde-format
 msgid "Matthias Elter"
 msgstr "Matthias Elter"
 
-#: main.cpp:118
+#: main.cpp:110
 #, kde-format
 msgid "Matthias Ettrich"
 msgstr "Matthias Ettrich"
 
-#: main.cpp:119
+#: main.cpp:111
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Waldo Bastian"
 
-#: main.cpp:125
+#: main.cpp:117
 #, kde-format
 msgid "List all possible modules"
 msgstr "Uzskaitīt visus iespējamos moduļus"
 
-#: main.cpp:126
+#: main.cpp:118
 #, kde-format
 msgid "Configuration module to open"
 msgstr "Atveramais konfigurācijas modulis"
 
-#: main.cpp:127
+#: main.cpp:119
 #, kde-format
 msgid "Space separated arguments for the module"
 msgstr "Ar atstarpēm atdalīti moduļa parametri"
 
-#: main.cpp:128
+#: main.cpp:120
 #, kde-format
 msgid "Use a specific icon for the window"
 msgstr "Logam izmantot specifisku ikonu"
 
-#: main.cpp:129
+#: main.cpp:121
 #, kde-format
 msgid "Use a specific caption for the window"
 msgstr "Logam izmantot specifisku virsrakstu"
 
-#: main.cpp:130
+#: main.cpp:122
 #, kde-format
 msgid "Show an indicator when settings have changed from their default value"
 msgstr "Rādīt indikatoru, kad iestatījumi mainās no to noklusējuma vērtības"
 
-#: main.cpp:131
+#: main.cpp:123
 #, kde-format
 msgid "Internal, for testing"
 msgstr "Iekšēji, testēšanai"
 
-#: main.cpp:139
+#: main.cpp:131
 #, kde-format
 msgid "The following modules are available:"
 msgstr "Pieejami ir šādi moduļi:"
 
-#: main.cpp:156
+#: main.cpp:148
 #, kde-format
 msgid "No description available"
 msgstr "Nav pieejams apraksts"
