@@ -16,24 +16,19 @@
 #include <QCheckBox>
 #include <QDialog>
 #include <QDialogButtonBox>
-#include <QDir>
 #include <QLineEdit>
 #include <QPainter>
 #include <QPushButton>
-#include <QSortFilterProxyModel>
-#include <QStandardPaths>
 #include <QStyle>
 #include <QStyleOptionViewItem>
 #include <QVBoxLayout>
 
 #include <KAboutPluginDialog>
-#include <KCategorizedSortFilterProxyModel>
 #include <KCategorizedView>
 #include <KCategoryDrawer>
 #include <KLocalizedString>
 #include <KPluginMetaData>
 #include <KStandardGuiItem>
-#include <utility>
 
 static constexpr int s_margin = 5;
 

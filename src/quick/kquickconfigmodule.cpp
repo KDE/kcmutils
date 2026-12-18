@@ -13,6 +13,7 @@
 #include "kcmutils_debug.h"
 
 #include <QDebug>
+#include <QQmlComponent>
 #include <QQmlContext>
 #include <QQmlEngine>
 #include <QQmlFileSelector>

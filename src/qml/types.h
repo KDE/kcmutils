@@ -7,7 +7,7 @@
 #ifndef KCMUTILS_QML_TYPES
 #define KCMUTILS_QML_TYPES
 
-#include <QQmlEngine>
+#include <QtQmlIntegration/qqmlintegration.h>
 
 #include <kquickconfigmodule.h>
 

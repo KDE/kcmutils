@@ -7,7 +7,7 @@
 #ifndef KCMUTILS_PRIVATE_QML_TYPES
 #define KCMUTILS_PRIVATE_QML_TYPES
 
-#include <QQmlEngine>
+#include <QtQmlIntegration/qqmlintegration.h>
 
 #include <kpluginproxymodel.h>
 

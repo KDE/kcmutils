@@ -7,21 +7,18 @@
 
 #include "kcmoduleqml_p.h"
 
+#include <QQmlComponent>
 #include <QQuickItem>
 #include <QQuickWidget>
 #include <QQuickWindow>
 #include <QTimer>
 #include <QVBoxLayout>
 
-#include <KAboutData>
-#include <KLocalizedContext>
-#include <KPageWidget>
 #include <QQmlEngine>
 
 #include "quick/kquickconfigmodule.h"
 
 #include <kcmutils_debug.h>
-#include <qquickitem.h>
 
 class QmlConfigModuleWidget;
 class KCModuleQmlPrivate

@@ -15,9 +15,7 @@
 #include "kcmultidialog_p.h"
 #include <kcmutils_debug.h>
 
-#include <QApplication>
 #include <QDesktopServices>
-#include <QJsonArray>
 #include <QLayout>
 #include <QProcess>
 #include <QPushButton>

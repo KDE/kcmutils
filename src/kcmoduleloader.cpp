@@ -9,20 +9,16 @@
 */
 
 #include "kcmoduleloader.h"
-#include "kcmoduledata.h"
 #include "kcmoduleqml_p.h"
 #include "kquickconfigmoduleloader.h"
 #include <kcmutils_debug.h>
 
 #include <QJsonArray>
 #include <QLabel>
-#include <QLibrary>
 #include <QVBoxLayout>
 
-#include <KAboutData>
 #include <KAuthorized>
 #include <KLocalizedString>
-#include <KMessageBox>
 #include <KPluginFactory>
 #include <QQmlEngine>
 

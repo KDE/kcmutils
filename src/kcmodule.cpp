@@ -7,14 +7,10 @@
 */
 
 #include "kcmodule.h"
-#include "kabstractconfigmodule.h"
-#include "kcmutils_debug.h"
 
 #include <QVBoxLayout>
 
 #include <KConfigDialogManager>
-#include <KConfigSkeleton>
-#include <KLocalizedString>
 
 class KCModuleProxyInternal : public QWidget
 {

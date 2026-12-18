@@ -8,29 +8,22 @@
 #ifndef KPLUGINWIDGET_P_H
 #define KPLUGINWIDGET_P_H
 
-#include <QAbstractListModel>
 
-#include <KCategorizedSortFilterProxyModel>
-#include <KConfigGroup>
 #include <kwidgetitemdelegate.h>
 
-#include <kcmutils_export.h>
 
 #include "kpluginmodel.h"
 
-class QAbstractItemView;
+#include <functional>
+
 class QCheckBox;
-class QLabel;
 class QLineEdit;
 class QPushButton;
 
 class KCategorizedView;
 class KCategoryDrawer;
-class KCModuleProxy;
 
 class KPluginProxyModel;
-class PluginDelegate;
-class PluginEntry;
 
 class KPluginWidgetPrivate
 {

@@ -8,6 +8,8 @@
 #include "settingstateproxy.h"
 #include "kcmutils_debug.h"
 
+#include <KCoreConfigSkeleton>
+
 #include <QDebug>
 #include <QMetaMethod>
 

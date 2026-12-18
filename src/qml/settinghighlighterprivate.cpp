@@ -7,8 +7,6 @@
 
 #include "settinghighlighterprivate.h"
 
-#include <QGuiApplication>
-#include <QQmlContext>
 
 namespace
 {

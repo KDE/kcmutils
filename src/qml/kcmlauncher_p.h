@@ -8,7 +8,7 @@
 #define KCMSHELL_H
 
 #include <QObject>
-#include <QQmlEngine>
+#include <QtQmlIntegration/qqmlintegration.h>
 
 /*!
  * \qmltype KCMLauncher

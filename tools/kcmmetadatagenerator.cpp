@@ -10,6 +10,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QString>
+#include <QStringList>
 
 static QStringList jsonArrayToStringList(const QJsonArray &array)
 {

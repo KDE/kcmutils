@@ -18,7 +18,6 @@
 
 class KConfigDialogManager;
 class KCoreConfigSkeleton;
-class KConfigSkeleton;
 class KCModulePrivate;
 
 /*!

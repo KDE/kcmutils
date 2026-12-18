@@ -11,8 +11,6 @@
 
 #include <memory>
 
-class QQuickItem;
-class QQmlEngine;
 class KCModuleQmlPrivate;
 class KQuickConfigModule;
 

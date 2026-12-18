@@ -14,12 +14,9 @@
 #include <QDebug>
 #include <QIcon>
 #include <QQmlEngine>
-#include <QRegularExpression>
-#include <QStandardPaths>
 #include <QTimer>
 
 #include <KAboutData>
-#include <KAuthorized>
 #include <KCModule>
 #include <KCMultiDialog>
 #include <KLocalizedString>

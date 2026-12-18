@@ -10,9 +10,9 @@
 
 #include <QObject>
 #include <QPointer>
-#include <QQmlEngine>
+#include <QtQmlIntegration/qqmlintegration.h>
 
-#include <KCoreConfigSkeleton>
+class KCoreConfigSkeleton;
 
 /*!
  * \qmltype SettingStateProxy
@@ -26,6 +26,7 @@ class SettingStateProxy : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
+    Q_MOC_INCLUDE(<KCoreConfigSkeleton>)
 
     /*!
      * \qmlproperty KCoreConfigSkeleton SettingStateProxy::configObject

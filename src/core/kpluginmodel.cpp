@@ -6,7 +6,6 @@
 */
 
 #include "kpluginmodel.h"
-#include "kpluginproxymodel.h"
 
 #include <QPluginLoader>
 
@@ -14,9 +13,9 @@
 #include <KConfig>
 #include <KConfigGroup>
 
+#include <algorithm>
 #include <utility>
 
-#include "kcmutilscore_debug.h"
 
 class KPluginModelPrivate
 {

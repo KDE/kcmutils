@@ -9,6 +9,7 @@
 #include "kcmutilscore_export.h"
 
 #include <QObject>
+#include <QVariant>
 
 #include <memory>
 

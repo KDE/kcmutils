@@ -15,6 +15,7 @@
 #include <KSharedConfig>
 #include <kcmutils_export.h>
 
+#include <functional>
 #include <memory>
 
 class QPushButton;
