@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmutils\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 00:58+0000\n"
+"POT-Creation-Date: 2026-12-19 00:55+0000\n"
 "PO-Revision-Date: 2026-10-06 08:03+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -27,92 +27,92 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "nemhirsl@gmail.com"
 
-#: main.cpp:102
+#: main.cpp:110
 #, kde-format
 msgid "A tool to start single system settings modules"
 msgstr "Samostalno pokretanje modula Sistemskih postavki"
 
-#: main.cpp:104
+#: main.cpp:112
 #, kde-format
 msgid "(c) 1999-2023, The KDE Developers"
 msgstr "© 1999–2023, programeri KDE‑a"
 
-#: main.cpp:106
+#: main.cpp:114
 #, kde-format
 msgid "Frans Englich"
 msgstr "Frans Englih"
 
-#: main.cpp:106
+#: main.cpp:114
 #, kde-format
 msgid "Maintainer"
 msgstr "Održavalac"
 
-#: main.cpp:107
+#: main.cpp:115
 #, kde-format
 msgid "Daniel Molkentin"
 msgstr "Danijel Molkentin"
 
-#: main.cpp:108
+#: main.cpp:116
 #, kde-format
 msgid "Matthias Hoelzer-Kluepfel"
 msgstr "Matijas Helcer-Klipfel"
 
-#: main.cpp:109
+#: main.cpp:117
 #, kde-format
 msgid "Matthias Elter"
 msgstr "Matijas Elter"
 
-#: main.cpp:110
+#: main.cpp:118
 #, kde-format
 msgid "Matthias Ettrich"
 msgstr "Matijas Etrih"
 
-#: main.cpp:111
+#: main.cpp:119
 #, kde-format
 msgid "Waldo Bastian"
 msgstr "Valdo Bastijan"
 
-#: main.cpp:117
+#: main.cpp:125
 #, kde-format
 msgid "List all possible modules"
 msgstr "Spisak svih mogućih modula"
 
-#: main.cpp:118
+#: main.cpp:126
 #, kde-format
 msgid "Configuration module to open"
 msgstr "Kontrolni modul koji treba otvoriti"
 
-#: main.cpp:119
+#: main.cpp:127
 #, kde-format
 msgid "Space separated arguments for the module"
 msgstr "Argumenti za modul, razdvojeni razmakom"
 
-#: main.cpp:120
+#: main.cpp:128
 #, kde-format
 msgid "Use a specific icon for the window"
 msgstr "Koristi zadatu ikonicu za prozor"
 
-#: main.cpp:121
+#: main.cpp:129
 #, kde-format
 msgid "Use a specific caption for the window"
 msgstr "Koristi zadati natpis za prozor"
 
-#: main.cpp:122
+#: main.cpp:130
 #, kde-format
 msgid "Show an indicator when settings have changed from their default value"
 msgstr "Prikaži pokazatelj kada se postavke razlikuju od podrazumijevanih"
 
-#: main.cpp:123
+#: main.cpp:131
 #, kde-format
 msgid "Internal, for testing"
 msgstr "Interno, za probu"
 
-#: main.cpp:131
+#: main.cpp:139
 #, kde-format
 msgid "The following modules are available:"
 msgstr "Dostupni su sljedeći moduli:"
 
-#: main.cpp:148
+#: main.cpp:156
 #, kde-format
 msgid "No description available"
 msgstr "Nema opisa"
