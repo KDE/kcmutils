@@ -10,8 +10,8 @@
 #ifndef KCMODULELOADER_H
 #define KCMODULELOADER_H
 
+#include "kcmodule.h"
 #include <KPluginMetaData>
-#include <kcmodule.h>
 
 #include <memory>
 
